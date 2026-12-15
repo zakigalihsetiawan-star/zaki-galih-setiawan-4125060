@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Kontak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Hubungi Saya</h2>
+        <p>Silakan isi form berikut untuk mengirim pesan.</p>
+
+        <form id="contactForm">
+
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" placeholder="Masukkan nama">
+            <small class="error" id="namaError"></small>
+
+            <label for="email">Email</label>
+            <input type="text" id="email" placeholder="Masukkan email">
+            <small class="error" id="emailError"></small>
+
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" placeholder="Tulis pesan Anda"></textarea>
+            <small class="error" id="pesanError"></small>
+
+            <button type="submit">Kirim Pesan</button>
+
+            <p id="successMessage"></p>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
